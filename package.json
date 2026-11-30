@@ -1,0 +1,24 @@
+{
+  "name": "catalogo-filmes",
+  "version": "1.0.0",
+  "description": "Projeto com um catálogo de filmes, utilizando tabelas com html semântico e atributos de acessibilidade.",
+  "keywords": [
+    "tabelas",
+    "html",
+    "css",
+    "html-semântico",
+    "acessibilidade",
+    "filmes",
+    "catálogo"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "http://github.com"
+  },
+  "license": "ISC",
+  "author": "Ivo",
+  "main": "index.html",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
